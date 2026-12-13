@@ -1,4 +1,4 @@
-# Football Edge
+# Preliminary Football Expected Goals Edge Model
 
 A Premier League match analyser that compares a Dixon-Coles-style goals model against bookmaker odds to flag possible value bets.
 
